@@ -1,6 +1,6 @@
 <picture>
   <source srcset="banner.webp" type="image/webp">
-  <img src="banner.gif" alt="hi, i'm juan yuune" width="100%">
+  <img src="banner.gif" alt="hey, i'm juan" width="100%">
 </picture>
 
 ## About
