@@ -1,11 +1,11 @@
 <picture>
   <source srcset="banner.webp" type="image/webp">
-  <img src="banner.gif" alt="Juan Peter Timothy Yuune, PhD Student, Yuan Ze University" width="100%">
+  <img src="banner.gif" alt="Hi, I'm Juan Yuune. PhD Student, Yuan Ze University" width="100%">
 </picture>
 
 ## About
 
-- PhD student in Computer Science and Engineering, Yuan Ze University (Taiwan)
+- Juan Peter Timothy Yuune, PhD student in Computer Science and Engineering, Yuan Ze University (Taiwan)
 - Research: deep learning on peptide and protein sequences for immunology
 - Methods: protein language models, retrieval-augmented embeddings, knowledge graphs
 
