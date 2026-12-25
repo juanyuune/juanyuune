@@ -1,6 +1,6 @@
 <picture>
   <source srcset="banner.webp" type="image/webp">
-  <img src="banner.gif" alt="Hi, I'm Juan Yuune. PhD Student, Yuan Ze University" width="100%">
+  <img src="banner.gif" alt="hi, i'm juan yuune" width="100%">
 </picture>
 
 ## About
